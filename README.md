@@ -15,8 +15,8 @@ Optionally, on a confirmed successful capture it can **clone** the Pokémon acto
 Drop the `pokeball-capture` folder into `Data/modules/` (or install from a manifest you host yourself).
 
 ## Usage
-1. Give your players Pokéball-type items (any names you add to **Pokéball Item Names**).
-2. Player controls a token, targets a Pokémon token, then uses a configured Pokéball item.
+1. Goto the config settings and set the "Names" for all your Pokeballs. 
+2. While a Pokeball is in your inventory, target an actor and activate the item to trigger this module (The item may need an Activity if using dnd5e)
 3. After the 3rd shake, the configured audience will be asked: **Capture successful?** (Yes/No)
 4. If capture is successful and **Auto-Store Captures** is enabled, the origin player is prompted: **Box or Active?**
 
