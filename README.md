@@ -54,7 +54,7 @@ After resolution, the module calls:
 After a GM stores a captured Pokémon, the module calls:
 - `Hooks.callAll("pokeballCaptureStored", data)`
 
-## Extensibility
+## Warning
 By using this module, you accept that you are okay with AI being used to assist in the creation of the module.
 
 https://github.com/user-attachments/assets/671e7583-1884-4a60-b07c-de2d9a4a2687
